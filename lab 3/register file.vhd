@@ -17,8 +17,8 @@ begin
 				regA_matrix(regA) <= data_in;
 			else      				-- read mode
 				dataA_out <= regA_matrix(regA);
-			end if
+			end if;
 			dataB_out <= regA_matrix(regB);
 		end if;
-	end process registerProcess;
+	end process regFileProcess;
 end architecture behavior; 
