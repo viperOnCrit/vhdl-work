@@ -1,0 +1,3 @@
+entity sign_extend is
+	port (input: in half_word; output: out dlx_word);
+end entity sign_extend;

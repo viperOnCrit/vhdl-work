@@ -1,0 +1,112 @@
+m255
+K4
+z2
+!s11e vcom 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/intelFPGA/20.1
+Ealu
+Z0 w1760564388
+Z1 DPx4 work 13 bv_arithmetic 0 22 LZgoU72;<NkmOWPlz8?Of2
+Z2 DPx4 work 9 dlx_types 0 22 bk`1g64Io:U_4l@W>X?B`2
+!i122 20
+Z3 dC:/Users/joey/Documents/vhdl/lab 2
+Z4 8C:/Users/joey/Documents/vhdl/lab 2/alu_template.vhd
+Z5 FC:/Users/joey/Documents/vhdl/lab 2/alu_template.vhd
+l0
+L9 1
+Vc;kcKQ6EGK54nXY^L]I6]0
+!s100 ihScgRgAzQJE=CO>=79Cf0
+Z6 OV;C;2020.1;71
+32
+Z7 !s110 1760564397
+!i10b 1
+Z8 !s108 1760564397.000000
+Z9 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/joey/Documents/vhdl/lab 2/alu_template.vhd|
+Z10 !s107 C:/Users/joey/Documents/vhdl/lab 2/alu_template.vhd|
+!i113 1
+Z11 o-work work -2002 -explicit
+Z12 tExplicit 1 CvgOpt 0
+Abehavior
+R1
+R2
+Z13 DEx4 work 3 alu 0 22 c;kcKQ6EGK54nXY^L]I6]0
+!i122 20
+l17
+L15 45
+V7GVQi8OL4eXCLilN`J5`?3
+!s100 U:S_a3hJnLQBiBXh[N6Z80
+R6
+32
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
+Pbv_arithmetic
+!i122 14
+Z14 w1760558459
+R3
+8C:/Users/joey/Documents/vhdl/lab 2/bva.vhd
+FC:/Users/joey/Documents/vhdl/lab 2/bva.vhd
+l0
+L15 1
+VLZgoU72;<NkmOWPlz8?Of2
+!s100 DK;Y`J0lJAh`j:XUgQ7B<1
+R6
+32
+b1
+Z15 !s110 1760563660
+!i10b 1
+Z16 !s108 1760563660.000000
+!s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/joey/Documents/vhdl/lab 2/bva.vhd|
+!s107 C:/Users/joey/Documents/vhdl/lab 2/bva.vhd|
+!i113 1
+R11
+R12
+Bbody
+R1
+!i122 15
+8C:/Users/joey/Documents/vhdl/lab 2/bva-b.vhd
+FC:/Users/joey/Documents/vhdl/lab 2/bva-b.vhd
+l0
+L1 1
+VIOX_LK53`U3VRDI:D^iY00
+!s100 ;^d^hPQojBY3:39_Lf`ZP1
+R6
+32
+R15
+!i10b 1
+R16
+!s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/joey/Documents/vhdl/lab 2/bva-b.vhd|
+!s107 C:/Users/joey/Documents/vhdl/lab 2/bva-b.vhd|
+!i113 1
+R11
+R12
+Pdlx_types
+!i122 15
+R14
+R3
+8C:/Users/joey/Documents/vhdl/lab 2/dlx-types.vhd
+FC:/Users/joey/Documents/vhdl/lab 2/dlx-types.vhd
+l0
+L2 1
+Vbk`1g64Io:U_4l@W>X?B`2
+!s100 `IJVo>^k9oeGbkWPO3RKi3
+R6
+32
+R15
+!i10b 1
+R16
+!s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/joey/Documents/vhdl/lab 2/dlx-types.vhd|
+!s107 C:/Users/joey/Documents/vhdl/lab 2/dlx-types.vhd|
+!i113 1
+R11
+R12
