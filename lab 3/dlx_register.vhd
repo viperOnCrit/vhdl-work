@@ -11,7 +11,7 @@ end entity dlx_register;
 
 architecture behavior of dlx_register is
 begin
-	registerProcess : process(in_val,clock,out_val) is
+	registerProcess : process(in_val,clock) is
 	begin
 		if clock = '1' then
 			out_val <= in_val;

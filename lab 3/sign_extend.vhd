@@ -5,9 +5,9 @@ end entity sign_extend;
 
 architecture behavior of dlx_register is
 begin
-		signExtendProcess : process(half_word, dlx_word) is
+		signExtendProcess : process(input) is
 		begin
-			output <= bc_sext(half_world, 32);
+			output <= bc_sext(input, 32);
 		end process signExtendProcess;
 end architecture behavior;
 -- use bv_sext

@@ -1,0 +1,7 @@
+entity regfile is
+port (read_notwrite,clock : in bit;
+regA,rebB: in register_index;
+data_in: in dlx_word;
+dataA_out,dataB_out: out dlx_word
+);
+end entity regfile;

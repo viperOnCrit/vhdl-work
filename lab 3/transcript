@@ -1,0 +1,47 @@
+# Compile of dlx_register.vhd failed with 1 errors.
+# Compile of bva.vhd was successful.
+# Compile of bva-b.vhd was successful.
+# Compile of dlx-types.vhd was successful.
+# Compile of mux.vhd failed with 1 errors.
+# Compile of sign_extend.vhd failed with 3 errors.
+# 6 compiles, 3 failed with 5 errors.
+# Compile of dlx_register.vhd failed with 1 errors.
+# Compile of bva.vhd was successful.
+# Compile of bva-b.vhd was successful.
+# Compile of dlx-types.vhd was successful.
+# Compile of mux.vhd failed with 1 errors.
+# Compile of sign_extend.vhd failed with 3 errors.
+# Compile of add4.vhd failed with 5 errors.
+# 7 compiles, 4 failed with 10 errors.
+# Compile of add4.vhd failed with 4 errors.
+# Compile of dlx_register.vhd failed with 1 errors.
+# Compile of dlx_register.vhd was successful.
+# Compile of bva.vhd was successful.
+# Compile of bva-b.vhd was successful.
+# Compile of dlx-types.vhd was successful.
+# Compile of mux.vhd was successful.
+# Compile of sign_extend.vhd failed with 3 errors.
+# Compile of add4.vhd failed with 3 errors.
+# Compile of register file.vhd failed with 3 errors.
+# 8 compiles, 3 failed with 9 errors.
+# Compile of dlx_register.vhd was successful.
+# Compile of bva.vhd was successful.
+# Compile of bva-b.vhd was successful.
+# Compile of dlx-types.vhd was successful.
+# Compile of mux.vhd was successful.
+# Compile of sign_extend.vhd failed with 3 errors.
+# Compile of add4.vhd failed with 3 errors.
+# Compile of register file.vhd failed with 1 errors.
+# 8 compiles, 3 failed with 7 errors.
+# Compile of register file.vhd failed with 1 errors.
+clear
+# invalid command name "clear"
+# Compile of dlx_register.vhd was successful.
+# Compile of bva.vhd was successful.
+# Compile of bva-b.vhd was successful.
+# Compile of dlx-types.vhd was successful.
+# Compile of mux.vhd was successful.
+# Compile of sign_extend.vhd failed with 3 errors.
+# Compile of add4.vhd failed with 3 errors.
+# Compile of register file.vhd failed with 1 errors.
+# 8 compiles, 3 failed with 7 errors.

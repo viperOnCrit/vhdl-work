@@ -7,7 +7,7 @@ end entity mux;
 
 architecture behavior of mux is
 begin
-	muxProcess : process(input_0,input_1,which, output) is
+	muxProcess : process(input_0,input_1,which) is
 		begin
 			if which = '1' then
 				output <= input_1;
