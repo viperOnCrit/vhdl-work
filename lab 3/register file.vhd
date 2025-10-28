@@ -1,4 +1,5 @@
-use dlx-types.all;
+use dlx_types.all;
+
 entity regfile is
 port (read_notwrite,clock : in bit;
 		regA,regB: in register_index;
