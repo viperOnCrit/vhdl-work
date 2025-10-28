@@ -1,4 +1,5 @@
-use dlx_types.all;
+use work.dlx_types.all;
+use work.bv_arithmetic.all;
 
 entity regfile is
 port (read_notwrite,clock : in bit;
@@ -11,15 +12,16 @@ end entity regfile;
 architecture behavior of regfile is
 begin
 	regFileProcess : process(read_notwrite,clock,regA,regB,data_in) is
-	type RegA_matrix is array (0 to 31) of dlx_word;
+	type dlx_matrix is array (0 to 31) of dlx_word;
+	variable reg_matrix : dlx_matrix;
 	begin
 		if clock = '1' then
-			if read_notwrite = '0' --edit mode
-				regA_matrix(regA) <= data_in;
+			if read_notwrite = '0' then --edit mode
+				reg_matrix(bv_to_natural(regA)) := data_in;
 			else      				-- read mode
-				dataA_out <= regA_matrix(regA);
+				dataA_out <= reg_matrix(bv_to_natural(regA));
 			end if;
-			dataB_out <= regA_matrix(regB);
+			dataB_out <= reg_matrix(bv_to_natural(regB));
 		end if;
 	end process regFileProcess;
 end architecture behavior; 
