@@ -1,0 +1,4 @@
+force -freeze sim:/add4/input 00000000000000000000000000000001 0
+run 50 ns
+force -freeze sim:/add4/input 00000000000000000000000000000100 0
+run 50 ns
