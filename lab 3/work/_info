@@ -10,161 +10,263 @@ z2
 cModel Technology
 dC:/Users/joey/Documents/vhdl/lab 2
 Eadd4
-w1761599218
-Z0 DPx4 work 9 dlx_types 0 22 bk`1g64Io:U_4l@W>X?B`2
-!i122 34
-Z1 dC:/Users/joey/Documents/GitHub/vhdl-work/lab 3
-8C:\Users\joey\Documents\GitHub\vhdl-work\lab 3\add4.vhd
-FC:\Users\joey\Documents\GitHub\vhdl-work\lab 3\add4.vhd
+Z0 w1761688012
+Z1 DPx4 work 13 bv_arithmetic 0 22 LZgoU72;<NkmOWPlz8?Of2
+Z2 DPx4 work 9 dlx_types 0 22 bk`1g64Io:U_4l@W>X?B`2
+!i122 40
+Z3 dC:/Users/joey/Documents/GitHub/vhdl-work/lab 3
+Z4 8C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/add4.vhd
+Z5 FC:/Users/joey/Documents/GitHub/vhdl-work/lab 3/add4.vhd
 l0
-L3 1
-VcZ8eR<7h9O2IG9WX>bCX20
-!s100 RPN5h74E`>]UNoL1K`O:U3
-Z2 OV;C;2020.1;71
+L4 1
+VC9N2388928j>6ObGeSMZm3
+!s100 gZ97=AkEjHg5U[:_doASi2
+Z6 OV;C;2020.1;71
 32
-Z3 !s110 1761600107
+Z7 !s110 1761688057
 !i10b 1
-Z4 !s108 1761600107.000000
-!s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:\Users\joey\Documents\GitHub\vhdl-work\lab 3\add4.vhd|
-!s107 C:\Users\joey\Documents\GitHub\vhdl-work\lab 3\add4.vhd|
+Z8 !s108 1761688057.000000
+Z9 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/add4.vhd|
+Z10 !s107 C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/add4.vhd|
 !i113 1
-Z5 o-work work -2002 -explicit
-Z6 tExplicit 1 CvgOpt 0
-Pbv_arithmetic
-!i122 31
-Z7 w1760558459
+Z11 o-work work -2002 -explicit
+Z12 tExplicit 1 CvgOpt 0
+Abehavior
 R1
+R2
+DEx4 work 4 add4 0 22 C9N2388928j>6ObGeSMZm3
+!i122 40
+l9
+L8 8
+Vbjc0EIZ:7S8ihG1U4zIoZ1
+!s100 `:7CRcn3?PdZ]GM30^YX?0
+R6
+32
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
+Pbv_arithmetic
+!i122 36
+Z13 w1760558459
+R3
 8C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/bva.vhd
 FC:/Users/joey/Documents/GitHub/vhdl-work/lab 3/bva.vhd
 l0
 L15 1
 VLZgoU72;<NkmOWPlz8?Of2
 !s100 DK;Y`J0lJAh`j:XUgQ7B<1
-R2
+R6
 32
 b1
-R3
+Z14 !s110 1761688056
 !i10b 1
-R4
+Z15 !s108 1761688056.000000
 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/bva.vhd|
 !s107 C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/bva.vhd|
 !i113 1
-R5
-R6
+R11
+R12
 Bbody
-DPx4 work 13 bv_arithmetic 0 22 LZgoU72;<NkmOWPlz8?Of2
-!i122 32
+R1
+!i122 37
 8C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/bva-b.vhd
 FC:/Users/joey/Documents/GitHub/vhdl-work/lab 3/bva-b.vhd
 l0
 L1 1
 VIOX_LK53`U3VRDI:D^iY00
 !s100 ;^d^hPQojBY3:39_Lf`ZP1
-R2
+R6
 32
-R3
+R7
 !i10b 1
-R4
+R15
 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/bva-b.vhd|
 !s107 C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/bva-b.vhd|
 !i113 1
-R5
-R6
+R11
+R12
 Edlx_register
-Z8 w1761599201
 R0
-!i122 30
-R1
-Z9 8C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/dlx_register.vhd
-Z10 FC:/Users/joey/Documents/GitHub/vhdl-work/lab 3/dlx_register.vhd
+R2
+!i122 35
+R3
+Z16 8C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/dlx_register.vhd
+Z17 FC:/Users/joey/Documents/GitHub/vhdl-work/lab 3/dlx_register.vhd
 l0
 L7 1
 V7GY4[KmTU9Z=5DT_H<]WD0
 !s100 bX0T]Bc9QV9cFSd6OASW60
-R2
-32
-R3
-!i10b 1
-Z11 !s108 1761600106.000000
-Z12 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/dlx_register.vhd|
-Z13 !s107 C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/dlx_register.vhd|
-!i113 1
-R5
 R6
+32
+R14
+!i10b 1
+R15
+Z18 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/dlx_register.vhd|
+Z19 !s107 C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/dlx_register.vhd|
+!i113 1
+R11
+R12
 Abehavior
-R0
+R2
 DEx4 work 12 dlx_register 0 22 7GY4[KmTU9Z=5DT_H<]WD0
-!i122 30
+!i122 35
 l13
 L12 9
 VMQj<fUU;7M>LAoWbMl@h81
 !s100 3Jo^J<KE8`;Qk<T^1b9Nh2
-R2
+R6
 32
-R3
+R14
 !i10b 1
+R15
+R18
+R19
+!i113 1
 R11
 R12
-R13
-!i113 1
-R5
-R6
 Pdlx_types
-!i122 32
-R7
-R1
+!i122 37
+R13
+R3
 8C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/dlx-types.vhd
 FC:/Users/joey/Documents/GitHub/vhdl-work/lab 3/dlx-types.vhd
 l0
 L2 1
 Vbk`1g64Io:U_4l@W>X?B`2
 !s100 `IJVo>^k9oeGbkWPO3RKi3
-R2
+R6
 32
-R3
+R7
 !i10b 1
-R4
+R8
 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/dlx-types.vhd|
 !s107 C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/dlx-types.vhd|
 !i113 1
-R5
-R6
+R11
+R12
 Emux
-Z14 w1761599226
-R0
-!i122 33
-R1
-Z15 8C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/mux.vhd
-Z16 FC:/Users/joey/Documents/GitHub/vhdl-work/lab 3/mux.vhd
+Z20 w1761599226
+R2
+!i122 38
+R3
+Z21 8C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/mux.vhd
+Z22 FC:/Users/joey/Documents/GitHub/vhdl-work/lab 3/mux.vhd
 l0
 L3 1
 VDzBRmkMA^79>k8NW9zjoA1
 !s100 Ra7Lh[8W`PaLVCoLX`l5z3
-R2
-32
-R3
-!i10b 1
-R4
-Z17 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/mux.vhd|
-Z18 !s107 C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/mux.vhd|
-!i113 1
-R5
 R6
+32
+R7
+!i10b 1
+R8
+Z23 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/mux.vhd|
+Z24 !s107 C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/mux.vhd|
+!i113 1
+R11
+R12
 Abehavior
-R0
+R2
 DEx4 work 3 mux 0 22 DzBRmkMA^79>k8NW9zjoA1
-!i122 33
+!i122 38
 l9
 L8 11
 VZ9Ra7hUdTHk6Lci^6gmQe3
 !s100 lfHOSgI??5;cL0`3MeS>23
-R2
-32
-R3
-!i10b 1
-R4
-R17
-R18
-!i113 1
-R5
 R6
+32
+R7
+!i10b 1
+R8
+R23
+R24
+!i113 1
+R11
+R12
+Eregfile
+R0
+R1
+R2
+!i122 41
+R3
+Z25 8C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/register file.vhd
+Z26 FC:/Users/joey/Documents/GitHub/vhdl-work/lab 3/register file.vhd
+l0
+L4 1
+VcHRn>7^YBFRlzDZ1h6S=A0
+!s100 _H1dX1GA^3VJVEMTi:M>_3
+R6
+32
+R7
+!i10b 1
+R8
+Z27 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/register file.vhd|
+!s107 C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/register file.vhd|
+!i113 1
+R11
+R12
+Abehavior
+R1
+R2
+DEx4 work 7 regfile 0 22 cHRn>7^YBFRlzDZ1h6S=A0
+!i122 41
+l13
+L12 16
+V29<noJ0Y?^EQ1Q02K^``^3
+!s100 afDz0[eI0a:OG?cR6LHHb0
+R6
+32
+R7
+!i10b 1
+R8
+R27
+Z28 !s107 C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/register file.vhd|
+!i113 1
+R11
+R12
+Esign_extend
+R0
+R1
+R2
+!i122 39
+R3
+Z29 8C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/sign_extend.vhd
+Z30 FC:/Users/joey/Documents/GitHub/vhdl-work/lab 3/sign_extend.vhd
+l0
+L4 1
+Vfg9:<iKaf9TgLYC4BAP9G3
+!s100 [E>MIT>A>X`z2a0Izi1eA3
+R6
+32
+R7
+!i10b 1
+R8
+Z31 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/sign_extend.vhd|
+Z32 !s107 C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/sign_extend.vhd|
+!i113 1
+R11
+R12
+Abehavior
+R1
+R2
+DEx4 work 11 sign_extend 0 22 fg9:<iKaf9TgLYC4BAP9G3
+!i122 39
+l9
+L8 7
+VTZTmXb`Fa8VGmFLHX2@b<0
+!s100 zP1i7zzXnK^Rg^956F2W]1
+R6
+32
+R7
+!i10b 1
+R8
+R31
+R32
+!i113 1
+R11
+R12
