@@ -56,23 +56,23 @@ Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 
 -- Compiling entity dlx_register
 -- Compiling architecture behavior of dlx_register
 
-} {} {}} {C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/register file.vhd} {0 {vcom -work work -2002 -explicit -stats=none {C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/register file.vhd}
-Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
--- Loading package STANDARD
-** Error: C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/register file.vhd(1): near "-": (vcom-1576) expecting '[' or '.' or '(' or '\''.
-
-} {4.0 5.0} {}} {C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/add4.vhd} {0 {vcom -work work -2002 -explicit -stats=none {C:\Users\joey\Documents\GitHub\vhdl-work\lab 3\add4.vhd}
+} {} {}} {C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/register file.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/register file.vhd}
 Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
 -- Loading package STANDARD
 -- Loading package dlx_types
+-- Loading package bv_arithmetic
+-- Compiling entity regfile
+-- Compiling architecture behavior of regfile
+
+} {} {}} {C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/add4.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/add4.vhd}
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Loading package dlx_types
+-- Loading package bv_arithmetic
 -- Compiling entity add4
 -- Compiling architecture behavior of add4
-** Error: C:\Users\joey\Documents\GitHub\vhdl-work\lab 3\add4.vhd(11): (vcom-1581) No feasible entries for infix operator '+'.
-** Error: C:\Users\joey\Documents\GitHub\vhdl-work\lab 3\add4.vhd(11): (vcom-1590) Bad expression in left operand of infix expression '**'.
-** Error: C:\Users\joey\Documents\GitHub\vhdl-work\lab 3\add4.vhd(11): Type error resolving infix expression "**" as type work.dlx_types.dlx_word.
-** Note: C:\Users\joey\Documents\GitHub\vhdl-work\lab 3\add4.vhd(13): VHDL Compiler exiting
 
-} {7.0 10.0} {}} {C:/Users/joey/Documents/vhdl/lab 3/sign_extend.vhd} {0 {vcom -work work -2002 -explicit -stats=none {C:/Users/joey/Documents/vhdl/lab 3/sign_extend.vhd}
+} {} {}} {C:/Users/joey/Documents/vhdl/lab 3/sign_extend.vhd} {0 {vcom -work work -2002 -explicit -stats=none {C:/Users/joey/Documents/vhdl/lab 3/sign_extend.vhd}
 Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
 -- Loading package STANDARD
 ** Error: (vcom-11) Could not find work.dva.
@@ -85,15 +85,15 @@ Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 
 -- Loading package STANDARD
 -- Compiling package bv_arithmetic
 
-} {} {}} {C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/sign_extend.vhd} {0 {vcom -work work -2002 -explicit -stats=none {C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/sign_extend.vhd}
+} {} {}} {C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/sign_extend.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/sign_extend.vhd}
 Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
 -- Loading package STANDARD
-** Error: (vcom-11) Could not find work.dva.
-** Error (suppressible): C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/sign_extend.vhd(1): (vcom-1195) Cannot find expanded name "work.dva".
-** Error: C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/sign_extend.vhd(1): Unknown expanded name.
-** Note: C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/sign_extend.vhd(2): VHDL Compiler exiting
+-- Loading package dlx_types
+-- Loading package bv_arithmetic
+-- Compiling entity sign_extend
+-- Compiling architecture behavior of sign_extend
 
-} {4.0 5.0 6.0 7.0} {}} {C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/bva.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/bva.vhd}
+} {} {}} {C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/bva.vhd} {1 {vcom -work work -2002 -explicit -stats=none {C:/Users/joey/Documents/GitHub/vhdl-work/lab 3/bva.vhd}
 Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
 -- Loading package STANDARD
 -- Compiling package bv_arithmetic

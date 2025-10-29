@@ -1,47 +1,63 @@
-# Compile of dlx_register.vhd failed with 1 errors.
-# Compile of bva.vhd was successful.
-# Compile of bva-b.vhd was successful.
-# Compile of dlx-types.vhd was successful.
-# Compile of mux.vhd failed with 1 errors.
-# Compile of sign_extend.vhd failed with 3 errors.
-# 6 compiles, 3 failed with 5 errors.
-# Compile of dlx_register.vhd failed with 1 errors.
-# Compile of bva.vhd was successful.
-# Compile of bva-b.vhd was successful.
-# Compile of dlx-types.vhd was successful.
-# Compile of mux.vhd failed with 1 errors.
-# Compile of sign_extend.vhd failed with 3 errors.
-# Compile of add4.vhd failed with 5 errors.
-# 7 compiles, 4 failed with 10 errors.
-# Compile of add4.vhd failed with 4 errors.
-# Compile of dlx_register.vhd failed with 1 errors.
-# Compile of dlx_register.vhd was successful.
-# Compile of bva.vhd was successful.
-# Compile of bva-b.vhd was successful.
-# Compile of dlx-types.vhd was successful.
-# Compile of mux.vhd was successful.
-# Compile of sign_extend.vhd failed with 3 errors.
-# Compile of add4.vhd failed with 3 errors.
-# Compile of register file.vhd failed with 3 errors.
-# 8 compiles, 3 failed with 9 errors.
-# Compile of dlx_register.vhd was successful.
-# Compile of bva.vhd was successful.
-# Compile of bva-b.vhd was successful.
-# Compile of dlx-types.vhd was successful.
-# Compile of mux.vhd was successful.
-# Compile of sign_extend.vhd failed with 3 errors.
-# Compile of add4.vhd failed with 3 errors.
-# Compile of register file.vhd failed with 1 errors.
-# 8 compiles, 3 failed with 7 errors.
-# Compile of register file.vhd failed with 1 errors.
-clear
-# invalid command name "clear"
-# Compile of dlx_register.vhd was successful.
-# Compile of bva.vhd was successful.
-# Compile of bva-b.vhd was successful.
-# Compile of dlx-types.vhd was successful.
-# Compile of mux.vhd was successful.
-# Compile of sign_extend.vhd failed with 3 errors.
-# Compile of add4.vhd failed with 3 errors.
-# Compile of register file.vhd failed with 1 errors.
-# 8 compiles, 3 failed with 7 errors.
+vsim -gui work.regfile
+# vsim -gui work.regfile 
+# Start time: 15:36:54 on Oct 29,2025
+# Loading std.standard
+# Loading work.dlx_types
+# Loading work.bv_arithmetic(body)
+# Loading work.regfile(behavior)
+add wave -position insertpoint  \
+sim:/regfile/read_notwrite \
+sim:/regfile/clock \
+sim:/regfile/regA \
+sim:/regfile/regB \
+sim:/regfile/data_in \
+sim:/regfile/dataA_out \
+sim:/regfile/dataB_out
+do register_file.do
+# ** UI-Msg (suppressible): (vsim-4008) Object '/regfile/regA/' not found.
+# Error in macro ./register_file.do line 3
+# ** UI-Msg (suppressible): (vsim-4008) Object '/regfile/regA/' not found.
+# 
+#     while executing
+# "force -freeze sim:/regfile/regA/ 00011 0"
+# WARNING: No extended dataflow license exists
+do register_file.do
+# ** UI-Msg (suppressible): (vsim-4008) Object 'sim:/register/read_notwrite' not found.
+# Error in macro ./register_file.do line 10
+# ** UI-Msg (suppressible): (vsim-4008) Object 'sim:/register/read_notwrite' not found.
+# 
+#     while executing
+# "force -freeze sim:/register/read_notwrite 1 0"
+restart
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+do register_file.do
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+restart
+do register_file.do
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+restart
+do register_file.do
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+restart
+do register_file.do
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+restart
+do register_file.do
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+restart
+do register_file.do
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# End time: 16:14:41 on Oct 29,2025, Elapsed time: 0:37:47
+# Errors: 0, Warnings: 1
